@@ -1,0 +1,41 @@
+﻿Sınaq,Fayl,Növ,Düz cavab,AI cavabı,SymPy cavabı,AI düz,AI+SymPy düz,Vaxt (s)
+run1,01.jpg,Hesab,33,33,33,1,1,18.56
+run1,02.jpg,Hesab,5,5,5,1,1,9.42
+run1,03.jpg,Hesab,15,15,15,1,1,10.47
+run1,04.jpg,Hesab,65,65,65,1,1,10.67
+run1,05.jpg,Kəsr,7/12,7/12,7/12  (≈ 0.5833),1,1,13.17
+run1,06.jpg,Kəsr,1/12,1/12,1/12  (≈ 0.08333),1,1,12.05
+run1,07.jpg,Kəsr,3/2,3/2,3/2  (≈ 1.5),1,1,10.21
+run1,08.jpg,Kəsr,2,2,2,1,1,12.3
+run1,09.jpg,Xətti tənlik,4,x=4,x = 4,1,1,9.92
+run1,10.jpg,Xətti tənlik,10,x=10,x = 10,1,1,12.41
+run1,11.jpg,Xətti tənlik,7,x=7,x = 7,1,1,11.5
+run1,12.jpg,Xətti tənlik,12,x=12,x = 12,1,1,11.15
+run1,13.jpg,Kvadrat tənlik,"2, 3","x=2, x=3","x = 2, x = 3",1,1,15.26
+run1,14.jpg,Kvadrat tənlik,"-3, 3","x=3,x=-3","x = -3, x = 3",1,1,11.04
+run1,15.jpg,Kvadrat tənlik,"-2, 1/2","x=0.5,x=-2","x = -2, x = 1/2  (≈ 0.5)",1,1,16.26
+run1,16.jpg,Tənliklər sistemi,"7, 3",x=7 y=3,"x = 7, y = 3",1,1,16.63
+run1,17.jpg,Tənliklər sistemi,50,38,50,0,1,15.06
+run1,18.jpg,Mətnli məsələ,22,22,,1,1,14.69
+run1,19.jpg,Mətnli məsələ,400,400,,1,1,11.97
+run1,20.jpg,Mətnli məsələ,18,18,,1,1,12.13
+run2,01.jpg,Hesab,33,33,33,1,1,10.14
+run2,02.jpg,Hesab,5,5,5,1,1,9.02
+run2,03.jpg,Hesab,15,15,15,1,1,10.06
+run2,04.jpg,Hesab,65,65,65,1,1,10.88
+run2,05.jpg,Kəsr,7/12,7/12,7/12  (≈ 0.5833),1,1,13.23
+run2,06.jpg,Kəsr,1/12,1/12,1/12  (≈ 0.08333),1,1,14.32
+run2,07.jpg,Kəsr,3/2,3/2,3/2  (≈ 1.5),1,1,10.36
+run2,08.jpg,Kəsr,2,2,2,1,1,20.69
+run2,09.jpg,Xətti tənlik,4,x=4,x = 4,1,1,12.34
+run2,10.jpg,Xətti tənlik,10,x=10,x = 10,1,1,12.14
+run2,11.jpg,Xətti tənlik,7,x=7,x = 7,1,1,14.45
+run2,12.jpg,Xətti tənlik,12,12,x = 12,1,1,9.5
+run2,13.jpg,Kvadrat tənlik,"2, 3","x1=2, x2=3","x = 2, x = 3",1,1,15.57
+run2,14.jpg,Kvadrat tənlik,"-3, 3","x=3,-3","x = -3, x = 3",1,1,10.54
+run2,15.jpg,Kvadrat tənlik,"-2, 1/2","x=0.5,x=-2","x = -2, x = 1/2  (≈ 0.5)",1,1,15.61
+run2,16.jpg,Tənliklər sistemi,"7, 3",x=7 y=3,"x = 7, y = 3",1,1,15.43
+run2,17.jpg,Tənliklər sistemi,50,50,50,1,1,23.23
+run2,18.jpg,Mətnli məsələ,22,22,,1,1,11.86
+run2,19.jpg,Mətnli məsələ,400,400,,1,1,10.33
+run2,20.jpg,Mətnli məsələ,18,18,,1,1,12.36

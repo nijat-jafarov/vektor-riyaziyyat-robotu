@@ -1,0 +1,14 @@
+opencv-python>=4.8
+numpy>=1.24
+pytesseract>=0.3.10
+sympy>=1.12
+pillow>=9.0
+pytest>=7.0
+# Offline izahlı rejim (--engine latex), istəyə görə:
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+# pip install pix2tex
+edge-tts>=6.1
+sounddevice>=0.4
+SpeechRecognition>=3.10
+pyttsx3>=2.90
+pypdf>=4.0

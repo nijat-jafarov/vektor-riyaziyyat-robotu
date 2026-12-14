@@ -1,0 +1,87 @@
+=== Paketler === 
+Collecting edge-tts
+  Downloading edge_tts-7.4.2-py3-none-any.whl.metadata (3.1 kB)
+Collecting sounddevice
+  Using cached sounddevice-0.5.6-py3-none-win_amd64.whl.metadata (1.4 kB)
+Collecting SpeechRecognition
+  Downloading speechrecognition-3.18.0-py3-none-any.whl.metadata (29 kB)
+Collecting pyttsx3
+  Using cached pyttsx3-2.99-py3-none-any.whl.metadata (6.2 kB)
+Collecting aiohttp<4.0.0,>=3.8.0 (from edge-tts)
+  Downloading aiohttp-3.14.5-cp313-cp313-win_amd64.whl.metadata (8.5 kB)
+Collecting certifi>=2023.11.17 (from edge-tts)
+  Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting tabulate<1.0.0,>=0.4.4 (from edge-tts)
+  Using cached tabulate-0.10.0-py3-none-any.whl.metadata (40 kB)
+Collecting typing-extensions<5.0.0,>=4.1.0 (from edge-tts)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp<4.0.0,>=3.8.0->edge-tts)
+  Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp<4.0.0,>=3.8.0->edge-tts)
+  Using cached aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+Collecting attrs>=17.3.0 (from aiohttp<4.0.0,>=3.8.0->edge-tts)
+  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp<4.0.0,>=3.8.0->edge-tts)
+  Using cached frozenlist-1.8.0-cp313-cp313-win_amd64.whl.metadata (21 kB)
+Collecting multidict<8.0,>=4.5 (from aiohttp<4.0.0,>=3.8.0->edge-tts)
+  Downloading multidict-7.2.1-cp313-cp313-win_amd64.whl.metadata (6.3 kB)
+Collecting propcache>=0.2.0 (from aiohttp<4.0.0,>=3.8.0->edge-tts)
+  Downloading propcache-0.5.4-cp313-cp313-win_amd64.whl.metadata (25 kB)
+Collecting yarl<2.0,>=1.25.1 (from aiohttp<4.0.0,>=3.8.0->edge-tts)
+  Downloading yarl-1.25.1-cp313-cp313-win_amd64.whl.metadata (115 kB)
+Collecting idna>=2.0 (from yarl<2.0,>=1.25.1->aiohttp<4.0.0,>=3.8.0->edge-tts)
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting cffi (from sounddevice)
+  Using cached cffi-2.1.1-cp313-cp313-win_amd64.whl.metadata (2.6 kB)
+Collecting standard-aifc (from SpeechRecognition)
+  Downloading standard_aifc-3.13.0-py3-none-any.whl.metadata (969 bytes)
+Collecting audioop-lts (from SpeechRecognition)
+  Downloading audioop_lts-0.2.2-cp313-abi3-win_amd64.whl.metadata (2.0 kB)
+Collecting comtypes (from pyttsx3)
+  Downloading comtypes-1.5.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting pypiwin32 (from pyttsx3)
+  Using cached pypiwin32-223-py3-none-any.whl.metadata (236 bytes)
+Collecting pywin32 (from pyttsx3)
+  Downloading pywin32-312-cp313-cp313-win_amd64.whl.metadata (11 kB)
+Collecting pycparser (from cffi->sounddevice)
+  Using cached pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Collecting standard-chunk (from standard-aifc->SpeechRecognition)
+  Downloading standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)
+Downloading edge_tts-7.4.2-py3-none-any.whl (51 kB)
+Downloading aiohttp-3.14.5-cp313-cp313-win_amd64.whl (505 kB)
+Downloading multidict-7.2.1-cp313-cp313-win_amd64.whl (95 kB)
+Using cached tabulate-0.10.0-py3-none-any.whl (39 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading yarl-1.25.1-cp313-cp313-win_amd64.whl (101 kB)
+Using cached sounddevice-0.5.6-py3-none-win_amd64.whl (1.0 MB)
+Downloading speechrecognition-3.18.0-py3-none-any.whl (32.9 MB)
+   ---------------------------------------- 32.9/32.9 MB 48.8 kB/s eta 0:00:00
+Using cached pyttsx3-2.99-py3-none-any.whl (32 kB)
+Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+Using cached aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+Using cached frozenlist-1.8.0-cp313-cp313-win_amd64.whl (43 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
+Downloading propcache-0.5.4-cp313-cp313-win_amd64.whl (45 kB)
+Downloading audioop_lts-0.2.2-cp313-abi3-win_amd64.whl (30 kB)
+Using cached cffi-2.1.1-cp313-cp313-win_amd64.whl (185 kB)
+Downloading comtypes-1.5.0-py3-none-any.whl (325 kB)
+Using cached pycparser-3.12-py3-none-any.whl (62 kB)
+Using cached pypiwin32-223-py3-none-any.whl (1.7 kB)
+Downloading pywin32-312-cp313-cp313-win_amd64.whl (6.9 MB)
+   ---------------------------------------- 6.9/6.9 MB 98.4 kB/s eta 0:00:00
+Downloading standard_aifc-3.13.0-py3-none-any.whl (10 kB)
+Downloading standard_chunk-3.13.0-py3-none-any.whl (4.9 kB)
+Installing collected packages: standard-chunk, typing-extensions, tabulate, pywin32, pycparser, propcache, multidict, idna, frozenlist, comtypes, certifi, audioop-lts, attrs, aiohappyeyeballs, yarl, standard-aifc, pypiwin32, cffi, aiosignal, SpeechRecognition, sounddevice, pyttsx3, aiohttp, edge-tts
+
+Successfully installed SpeechRecognition-3.18.0 aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 attrs-26.1.0 audioop-lts-0.2.2 certifi-2026.11.20 cffi-2.1.1 comtypes-1.5.0 edge-tts-7.4.2 frozenlist-1.8.0 idna-3.22 multidict-7.2.1 propcache-0.5.4 pycparser-3.12 pypiwin32-223 pyttsx3-2.99 pywin32-312 sounddevice-0.5.6 standard-aifc-3.13.0 standard-chunk-3.13.0 tabulate-0.10.0 typing-extensions-4.16.0 yarl-1.25.1
+
+[notice] A new release of pip is available: 25.1.1 -> 26.3.1
+[notice] To update, run: C:\Users\Administrator\Documents\Vektor_LLM_layihesi\.venv\Scripts\python.exe -m pip install --upgrade pip
+=== Mikrofonlar === 
+{'name': 'Microphone Array (Realtek(R) Au', 'index': 1, 'hostapi': 0, 'max_input_channels': 2, 'max_output_channels': 0, 'default_low_input_latency': 0.09, 'default_low_output_latency': 0.09, 'default_high_input_latency': 0.18, 'default_high_output_latency': 0.18, 'default_samplerate': 44100.0}
+=== Ses testi === 
+Salam! Men riyaziyyat komekcisiyem. Misal: iks kvadratı çıxılsın 5 iks üstəgəl 6 bərabərdir 0
+SES OK
+=== BITDI === 

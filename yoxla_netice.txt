@@ -1,0 +1,37 @@
+=== Tarix === 
+Sat 12/12/2026 
+10:40 AM
+=== Disk C bos yer === 
+8.4 GB bos, 194.2 GB istifade
+=== Ollama === 
+ollama version is 0.40.21
+NAME           ID              SIZE      MODIFIED     
+qwen3-vl:4b    a1b29c246319    3.3 GB    38 hours ago    
+=== OLLAMA_MODEL === 
+qwen3-vl:4b
+=== Python === 
+C:\Users\Administrator\Documents\Vektor_LLM_layihesi\.venv\Scripts\python.exe 3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]
+cv2 5.1.0 sympy 1.14.0
+pillow 13.0.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import pix2tex;print('pix2tex OK')
+    ^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'pix2tex'
+=== Text test === 
+
+============================================================
+Oxundu : 2x+3=11
+Mövzu  : Xətti tənlik
+
+Həll:
+  1. Tənlik: 2*x + 3 = 11
+  2. Bütün hədləri sol tərəfə keçiririk: 2*x - 8 = 0
+  3. Bu xətti tənlikdir: 2·x + (-8) = 0
+  4. Sərbəst həddi sağa keçiririk: 2·x = 8
+  5. Hər tərəfi 2-ə bölürük: x = 4
+  6. Yoxlama: x = 4 yerinə qoyanda sol tərəf = sağ tərəf ✓
+
+Cavab  : x = 4
+============================================================
+=== BITDI === 

@@ -1,0 +1,3 @@
+Misalların şəkillərini bu qovluğa qoyun (01.jpg, 02.jpg, ...).
+Hər şəklin adı və düz cavabı ../cavablar.csv faylında olmalıdır.
+Hazırkı cavablar.csv yalnız nümunədir — öz misallarınızla əvəz edin.

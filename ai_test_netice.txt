@@ -1,0 +1,22 @@
+Model: qwen3-vl:4b 
+Rejim: local
+
+============================================================
+Oxundu : 12+7*3
+1/3+1/4
+2x+3=11
+(15-5)/2
+3x-4=2x+6
+Mövzu  : kəsrlər, tənliklər
+
+Həll:
+  1. 1-ci addım: 12+7*3 ifadəsində 7*3=21, sonra 12+21=33
+  2. 2-ci addım: 1/3+1/4 ifadəsində 4*1=4 və 3*1=3, 4+3=7, sonra 7/12
+  3. 3-cü addım: 2x+3=11 tənliyində 3-11=-8, sonra 2x=-8, x=-4
+  4. 4-cü addım: (15-5)/2 ifadəsində 15-5=10, sonra 10/2=5
+  5. 5-ci addım: 3x-4=2x+6 tənliyində 3x-2x=6+4, x=10
+
+Cavab  : 12+7*3=33, 1/3+1/4=7/12, 2x+3=11-də x=-4, (15-5)/2=5, 3x-4=2x+6-də x=10
+Yoxlama: SymPy ilə yoxlamaq mümkün olmadı
+============================================================
+=== BITDI === 
